@@ -1,0 +1,19 @@
+# Character images directory
+# Add character portrait images here:
+# - richard-hendricks.jpg
+# - erlich-bachman.jpg
+# - bertram-gilfoyle.jpg
+# - dinesh-chugtai.jpg
+# - jared-dunn.jpg
+# - gavin-belson.jpg
+# - peter-gregory.jpg
+# - laurie-bream.jpg
+# - russ-hanneman.jpg
+# - monica-hall.jpg
+# - big-head.jpg
+# - default.jpg (fallback image)
+
+# Images should be optimized:
+# - Format: WebP or AVIF preferred, JPEG fallback
+# - Size: 256x256px for character portraits
+# - Compression: High quality but optimized for web
